@@ -4,8 +4,9 @@
 
 Prerequisite: Python 3.11+ with the standard `sqlite3` module. The provided Debian environment has Python 3.13 and SQLite 3.46 through Python. No dependencies need to be downloaded.
 
+From the root of the cloned repository:
+
 ```sh
-cd projects/07-healthops-intelligence
 python3 api/server.py
 ```
 

@@ -2,6 +2,10 @@
 
 **A fictional operations-intelligence demo for small healthcare facilities.** The system demonstrates an authenticated web application, role-aware REST endpoints, relational data, CSV workflows, transparent operational analytics, and audit records. Every included person, appointment, quantity, account, and metric is synthetic. This is not a clinical product, medical record system, or certified healthcare software.
 
+[Browser demo](https://jacobo-digital-lab-jesusz7x.vercel.app/demo/healthops-intelligence/) · [Portfolio](https://jacobo-digital-lab-jesusz7x.vercel.app/)
+
+The browser demo uses synthetic fixtures. To try the Python API and SQLite workflows, follow the local setup below.
+
 ## Current implementation
 
 - Python 3.13 standard-library HTTP API and static web server.
@@ -18,7 +22,6 @@ The first runnable version uses the standard library because Angular/Express pac
 Requirements: Python 3.11 or newer. No pip install, Node build, PostgreSQL server, Docker, or paid service is required.
 
 ```sh
-cd projects/07-healthops-intelligence
 python3 api/server.py
 ```
 
